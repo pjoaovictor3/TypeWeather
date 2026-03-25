@@ -21,7 +21,7 @@ Implementei a responsividade para que a aplicação seja adaptável a dispositiv
 ## ⚙️ Instruções de configuração
 ### Clone o projeto
 ```
-$ git clone https://github.com/Joaov9620/TypeWeather.git
+$ git clone https://github.com/pjoaovictor3/TypeWeather.git
 ```
 ### Acesse a pasta do projeto
 ```
